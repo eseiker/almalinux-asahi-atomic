@@ -9,7 +9,7 @@ COPY --chmod=0755 files/scripts /build_files/
 COPY *.pub /keys/
 
 # Base Image
-FROM quay.io/almalinuxorg/almalinux-bootc:10-kitten@sha256:f178af2ea63985cea34a55d7997a2d02cb161d38df4ef2cec79868f3d4d7af2e AS base
+FROM quay.io/almalinuxorg/almalinux-bootc:10@sha256:a5e14f3abdf2bebe01281d4719bde25cca96435368b2b2d42cc46bcb02e8dffb AS base
 
 ARG IMAGE_NAME
 ARG IMAGE_REGISTRY
