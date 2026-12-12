@@ -1,5 +1,7 @@
 # AlmaLinux Asahi bootc (ARM64)
 
+[ARCHIVED] moved to https://github.com/psboot-dev/images
+
 ## Base image
 
 This respin uses the minimal bootc image
